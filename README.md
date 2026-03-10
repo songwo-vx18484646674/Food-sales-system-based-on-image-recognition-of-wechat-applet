@@ -1,37 +1,44 @@
 # 微信小程序图片识别菜品销售系统
 
-#### 介绍
-基于微信小程序的图片识别的菜品销售系统，采用图像识别算法+协同过滤推荐算法+Java+Springboot+Vue+Mysql+微信小程序技术实现
+## 介绍
+基于微信小程序的图片识别的菜品销售系统，采用图像识别算法+协同过滤推荐算法+Java+Springboot+Vue+Mysql+微信小程序技术实现，上传菜品图片自动识别出菜品相关信息。
 
-#### 软件架构
-软件架构说明
+## 基于微信小程序的图片识别的菜品销售系统
 
+## 前言介绍
+基于微信小程序的图片识别的菜品销售系统是一个基于微信小程序的菜品销售平台，利用深度学习计算机视觉算法实现图片识别功能，用户可通过图片快速识别菜品名称。集成协同过滤推荐算法，根据用户收藏行为采用余弦相似度计算根据基于用户的协同过滤算法生成个性化推荐，提升用户体验。系统采用Spring Boot和Vue.js等技术开发，支持ECharts可视化图表展示数据，实现高效交互与数据分析。
 
-#### 安装教程
+## 01开发环境
+1.1 Java  技术
+1.2 Spring Boot 框架
+1.3 MySQL数据库
+1.4 B/S 结构
+1.5、微信开发者工具
+1.6、HBuilder X
+1.7、Vue.js 技术
+1.8、Uniapp
+1.9 深度学习计算机视觉算法图像识别
+1.10 协同过滤推荐算法
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 02系统功能模块
+亮点：（深度学习计算机视觉算法图像识别，协同过滤推荐算法，ECharts可视化图表展示）
+  具体运用基于用户的协同过滤方法，借助解析用户收藏行为数据，辨别出和目标用户有着相似兴趣偏好的用户群体，再依照这些相似用户的历史记录为目标用户生成个性化的音乐推荐列表。
 
-#### 使用说明
+  协同过滤算法的核心机制是依靠量化用户之间的相似性程度达成个性化推荐，在这个过程中，余弦相似度作为经典的相似性度量办法，在该领域得到了广泛运用。
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 功能展示
+![输入图片说明](image.png)
+![输入图片说明](image1.png)
+![输入图片说明](image2.png)
+![输入图片说明](image4.png)
+![输入图片说明](image5.png)
+![输入图片说明](image6.png)
+![输入图片说明](image7.png)
+![输入图片说明](image8.png)
+![输入图片说明](image9.png)
 
-#### 参与贡献
+### 后台管理系统
+![输入图片说明](image11.png)
+![输入图片说明](image12.png)
+![输入图片说明](image13.png)
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
